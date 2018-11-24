@@ -6,7 +6,7 @@ I am interested in Reactive Systems and Reacting Stream.
 
 == The Plan
 
-[[Sockets|sockets]]
+[[Sockets|https://github.com/saadlu/async-learning/wiki/sockets]]
 
 
 == Credits
