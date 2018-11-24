@@ -8,7 +8,7 @@ I am interested in Reactive Systems and Reacting Stream.
 
 1. Sockets:
 +
-include::socket.adoc[]
+include::socket.asciidoc []
 
 
 == Credits
