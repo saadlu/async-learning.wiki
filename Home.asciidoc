@@ -9,3 +9,10 @@ I am interested in Reactive Systems and Reacting Stream.
 1. Sockets:
 +
 include::socket.adoc[]
+
+
+== Credits
+
+Sources of notes comes from
+
+1. https://docs.oracle.com/javase/tutorial/networking/sockets/index.html
