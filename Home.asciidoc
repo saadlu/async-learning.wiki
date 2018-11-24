@@ -6,9 +6,7 @@ I am interested in Reactive Systems and Reacting Stream.
 
 == The Plan
 
-1. Sockets:
-+
-include::socket.asciidoc []
+1. Sockets: [Sockets](wiki/sockets)
 
 
 == Credits
