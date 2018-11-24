@@ -1,3 +1,5 @@
+== The Basics
+
 A Socket is a one end-point of a two-way communication link between two
 programs running on the network.
 
@@ -34,3 +36,24 @@ An endpoint is combination of an IP address and a port number.
 ====
 Every TCP connection can be uniquely identified by it's two endpoints.
 ====
+
+== Examples
+
+=== Single Threaded
+
+link:https://github.com/saadlu/async-learning/blob/master/sockets/src/main/java/net/saad/learning/async/sockets/EchoServer.java[EchoServer]
+link:https://github.com/saadlu/async-learning/blob/master/sockets/src/main/java/net/saad/learning/async/sockets/EchoClient.java[EchoClient]
+
+The problem with above is that the server can only handle one client at a time.
+Next, we solve this by creating a new Thread which when a client connection is
+accepted.
+
+=== Multi-threaded Echo Server
+
+link:https://github.com/saadlu/async-learning/blob/master/sockets/src/main/java/net/saad/learning/async/sockets/EchoMultiClientServer.java[EchoMultiClientServer]
+
+Handling multiple clients this way is problematic. Each client is handled by
+a Thread. But most of the time these Threads are waiting for inputs from
+clients. Creating threads are time consuming, and waiting is wasting.
+
+We can solve this with selectors.
