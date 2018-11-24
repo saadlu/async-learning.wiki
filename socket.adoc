@@ -1,0 +1,38 @@
+== Sockets
+
+A Socket is a one end-point of a two-way communication link between two
+programs running on the network.
+
+- Client side uses `Socket` class
+- Service side uses the `ServerSocket` class
+- Server creates `ServerSocket` binding to a port.
+- Client creates a `Socket` and makes a connection to a server by it's hostname
+and port. The client needs to identify itself to the server so the client binds
+itself to a local port that will be used during the connection.
++
+image::images/socket-5763d.png[]
+- Upon accepting the connection, the server gets a new socket bound to the
+same local port (this "connection" socket has the remote endpoint set to the
+address and port of the client).
+- A new socket is needed so that the server can use the first one to listen for
+more client connections.
++
+image::images/socket-e33c7.png[]
+- The client and server can communicate by writing to or reading from their
+sockets (remember: socket is one end-point of a connection)
+
+[TIP]
+====
+A socket is bound to port number so that the TCP layer can identify the
+application that the data is destined to be sent to.
+====
+
+[TIP]
+====
+An endpoint is combination of an IP address and a port number.
+====
+
+[TIP]
+====
+Every TCP connection can be uniquely identified by it's two endpoints.
+====
